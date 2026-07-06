@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Item</title>
+
+    <style>
+        body {
+            font-family: Poppins, sans-serif;
+            text-align: center;
+            padding: 40px;
+        }
+
+        img {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 15px;
+            margin-top: 20px;
+        }
+
+        .price {
+            font-size: 22px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        button {
+            background: #25D366;
+            color: white;
+            padding: 15px 25px;
+            border: none;
+            border-radius: 30px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="name"></h1>
+
+    <img id="img" />
+
+    <div class="price" id="price"></div>
+
+    <button onclick="order()">Order via WhatsApp</button>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+
+        const name = params.get("name");
+        const price = params.get("price");
+        const img = params.get("img");
+
+        document.getElementById("name").innerText = name;
+        document.getElementById("price").innerText = "Ksh " + price;
+        document.getElementById("img").src = "images/" + img;
+
+        function order() {
+            const phone = "254721319667";
+            const message = `Hi, I want to order ${name} (Ksh ${price}) from Kokoo Hotel`;
+            window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`);
+        }
+    </script>
+
+</body>
+
+</html>

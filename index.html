@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kokoo Hotel</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Poppins, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #fff;
+            color: #222;
+        }
+
+        /* NAV */
+        nav {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            background: #b30000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            z-index: 1000;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        nav h1 {
+            color: #fff;
+            font-size: 22px;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        /* HERO */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            padding: 20px;
+        }
+
+        .hero img {
+            width: 140px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            animation: pop 1.2s ease;
+        }
+
+        .hero h2 {
+            font-size: 50px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        @keyframes pop {
+            from {
+                transform: scale(0);
+            }
+
+            to {
+                transform: scale(1);
+            }
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 80px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            color: #b30000;
+            margin-bottom: 40px;
+        }
+
+        /* ABOUT */
+        .about {
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+        }
+
+        /* MENU */
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .card {
+            background: #fff;
+            border: 2px solid #b30000;
+            border-radius: 15px;
+            padding: 20px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            background: #b30000;
+            color: #fff;
+        }
+
+        .price {
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        /* CONTACT */
+        .contact {
+            background: #b30000;
+            color: #fff;
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 10px 0;
+        }
+
+        /* WHATSAPP BUTTON */
+        .whatsapp-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #25D366;
+            color: #fff;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            transition: 0.3s;
+            margin-top: 20px;
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+        }
+
+        .whatsapp-btn:hover {
+            background: #128C7E;
+            transform: translateY(-3px);
+        }
+
+        .whatsapp-btn img {
+            width: 28px;
+            height: 28px;
+        }
+
+        .contact-number {
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h1>Kokoo Hotel</h1>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <div class="hero" id="home">
+        <h2>Kokoo Hotel</h2>
+        <p>Delicious Food • Fresh Taste • Best Experience</p>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2 class="section-title">About Us</h2>
+        <div class="about">
+            <p>
+                Welcome to Kokoo Hotel — your trusted place for delicious meals,
+                refreshing drinks, and a warm dining experience. We serve quality
+                food made fresh every day with love and passion.
+            </p>
+            <p>Are you at home or caught up and cant make it to the hotel? Well worry no more! With our website, you can
+                easily make an order and pick it up at your convenience.</p>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu">
+        <h2 class="section-title">Our Menu</h2>
+        <p style="text-align: center; margin-bottom: 40px; font-size: 18px;">Explore our wide variety of meals, snacks,
+            and beverages. Click on any item to see item image and order via WhatsApp!</p>
+
+        <!-- BEVERAGES -->
+        <h3 class="section-title" style="font-size:24px;">☕ Beverages</h3>
+        <div class="menu">
+
+            <a class="card" href="item.html?name=Tea%20(Black)&price=40&img=tea.jpg">☕ Tea (Black)<div class="price">Ksh
+                    40</div></a>
+
+            <a class="card" href="item.html?name=Lemon%20Tea&price=50&img=lemon-tea.jpg">🍋 Lemon Tea<div class="price">
+                    Ksh 50</div></a>
+
+            <a class="card" href="item.html?name=Lemon%20Coffee&price=60&img=lemon-coffee.jpg">☕ Lemon Coffee<div
+                    class="price">Ksh 60</div></a>
+
+            <a class="card" href="item.html?name=Tea%20(Mixed)&price=30&img=tea-mixed.jpg">☕ Tea (Mixed)<div
+                    class="price">Ksh 30</div></a>
+
+            <a class="card" href="item.html?name=Tea%20Masala&price=40&img=tea-masala.jpg">☕ Tea Masala<div
+                    class="price">Ksh 40</div></a>
+
+            <a class="card" href="item.html?name=Coffee%20(White)&price=60&img=coffee-white.jpg">☕ Coffee (White)<div
+                    class="price">Ksh 60</div></a>
+
+            <a class="card" href="item.html?name=Coffee%20(Black)&price=60&img=coffee-black.jpg">☕ Coffee (Black)<div
+                    class="price">Ksh 60</div></a>
+
+            <a class="card" href="item.html?name=Chocolate%20(White)&price=60&img=chocolate-white.jpg">🍫 Chocolate
+                (White)<div class="price">Ksh 60</div></a>
+
+            <a class="card" href="item.html?name=Chocolate%20(Black)&price=50&img=chocolate-black.jpg">🍫 Chocolate
+                (Black)<div class="price">Ksh 50</div></a>
+
+            <a class="card" href="item.html?name=Milo%20(White)&price=60&img=milo-white.jpg">🥛 Milo (White)<div
+                    class="price">Ksh 60</div></a>
+
+            <a class="card" href="item.html?name=Milo%20(Black)&price=50&img=milo-black.jpg">🥛 Milo (Black)<div
+                    class="price">Ksh 50</div></a>
+
+            <a class="card" href="item.html?name=300ml%20Soda&price=50&img=300ml soda.jpg">🧃 300ml Soda<div
+                    class="price">Ksh 50</div></a>
+
+            <a class="card" href="item.html?name=500ml%20Soda&price=70&img=500ml soda.jpg">🥤 500ml Soda<div
+                    class="price">Ksh 70</div></a>
+
+            <a class="card" href="item.html?name=Pet%20Soda&price=80&img=pet soda.jpg">🥤 Pet Soda<div class="price">Ksh
+                    80</div></a>
+
+            <a class="card" href="item.html?name=Mango%20Juice&price=100&img=mango juice.jpg">🥭 Mango Juice<div
+                    class="price">Ksh 100</div></a>
+
+            <a class="card" href="item.html?name=Passion%20Juice&price=100&img=passion juice.jpg">🍹 Passion Juice<div
+                    class="price">Ksh 100</div></a>
+
+            <a class="card" href="item.html?name=Dasani%20Water&price=60&img=water.jpg">💧 Dasani Water<div
+                    class="price">Ksh 60</div></a>
+
+        </div>
+
+        <!-- SNACKS -->
+        <h3 class="section-title" style="font-size:24px;">🍟 Snacks</h3>
+        <div class="menu">
+
+            <a class="card" href="item.html?name=Mandazi&price=25&img=mandazi.jpg">🍩 Mandazi<div class="price">Ksh 25
+                </div></a>
+
+            <a class="card" href="item.html?name=Chapati&price=40&img=chapati.jpg">🥘 Chapati<div class="price">Ksh 40
+                </div></a>
+
+            <a class="card" href="item.html?name=Toast%20Bread&price=30&img=toast bread.jpg">🍞 Toast Bread<div
+                    class="price">
+                    Ksh 30</div></a>
+
+            <a class="card" href="item.html?name=Sausage&price=60&img=sausage.jpg">🌭 Sausage<div class="price">Ksh 60
+                </div></a>
+
+            <a class="card" href="item.html?name=Kebab&price=50&img=kebab.jpg">🥩 Kebab<div class="price">Ksh 50</div>
+            </a>
+
+            <a class="card" href="item.html?name=Samosa&price=50&img=samosa.jpg">🥟 Samosa<div class="price">Ksh 50
+                </div></a>
+
+        </div>
+
+        <!-- MEALS -->
+        <h3 class="section-title" style="font-size:24px;">🍽️ Meals</h3>
+        <div class="menu">
+
+            <a class="card" href="item.html?name=Plain%20Omelette&price=60&img=plain omelette.jpg">🍳 Plain Omelette<div
+                    class="price">Ksh 60</div></a>
+
+            <a class="card" href="item.html?name=Two%20Fried%20Eggs&price=60&img=eggs.jpg">🍳 Two Fried Eggs<div
+                    class="price">Ksh 60</div></a>
+
+            <a class="card" href="item.html?name=Spanish%20Omelette&price=80&img=spanish-omelette.jpg">🍳 Spanish
+                Omelette<div class="price">Ksh 80</div></a>
+
+            <a class="card" href="item.html?name=Chips&price=150&img=chips.jpg">🍟 Chips<div class="price">Ksh 150</div>
+            </a>
+
+            <a class="card" href="item.html?name=Chips%20+%20Kuku&price=400&img=chips-kuku.jpg">🍗 Chips + Kuku<div
+                    class="price">Ksh 400</div></a>
+
+            <a class="card" href="item.html?name=Quarter%20Chicken&price=250&img=quarter-chicken.jpg">🍗 ¼ Chicken<div
+                    class="price">Ksh 250</div></a>
+
+            <a class="card" href="item.html?name=Half%20Chicken&price=500&img=half-chicken.jpg">🍗 ½ Chicken<div
+                    class="price">Ksh 500</div></a>
+
+            <a class="card" href="item.html?name=Full%20Chicken&price=1000&img=full-chicken.jpg">🍗 Full Chicken<div
+                    class="price">Ksh 1000</div></a>
+
+        </div>
+    </section>
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <h2 class="section-title" style="color:white;">Contact Us</h2>
+        <p>📍 Visit Kokoo Hotel for the best food experience</p>
+        <p>📞 Call us: +254 721319667</p>
+        <p>📧 Email: info@kokoohotel.com</p>
+        <p class="contact-number">💬 WhatsApp: 0721319667</p>
+        <a href="https://wa.me/254721319667" target="_blank" class="whatsapp-btn">
+            <span style="font-size:22px;">📱</span>
+            Order via WhatsApp
+        </a>
+    </section>
+
+    <!-- BOTTOM IMAGE -->
+    <section style="text-align: center; padding: 40px 20px;">
+        <img src="images/logo.png" alt="Kokoo Hotel" style="max-width: 100px; border-radius: 10px;">
+    </section>
+
+    <footer>
+        © 2026 Kokoo Hotel | Designed by @_.biegon._
+    </footer>
+</body>

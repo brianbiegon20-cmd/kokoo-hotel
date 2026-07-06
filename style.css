@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 20px;
+    background: #b30000;
+    color: white;
+}
+
+.logo {
+    width: 100px;
+    height: auto;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 90vh;
+    background: url("images/restaurant.jpg") center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 40px;
+    border-radius: 10px;
+    color: white;
+}
+
+.hero-logo {
+    width: 120px;
+    margin-bottom: 10px;
+}
+
+/* MENU SECTION */
+.menu {
+    padding: 60px 20px;
+    text-align: center;
+    position: relative;
+}
+
+.menu-image {
+    position: relative;
+    display: inline-block;
+}
+
+.menu-image img {
+    width: 90%;
+    max-width: 700px;
+    border-radius: 10px;
+}
+
+/* WATERMARK LOGO */
+.watermark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url("images/logo.png") center no-repeat;
+    background-size: 250px;
+    opacity: 0.08;
+    pointer-events: none;
+}

@@ -1,0 +1,27 @@
+.logo {
+    width: 120px;
+    /* adjust size */
+    height: auto;
+    display: block;
+    margin: 0 auto 10px auto;
+    /* centers it */
+}
+
+.hero img.logo {
+    margin-bottom: 15px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-container img {
+    width: 30px;
+    /* adjust size if needed */
+    height: 30px;
+    object-fit: contain;
+    border-radius: 50%;
+    /* optional: makes it circular */
+}
